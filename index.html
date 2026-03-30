@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laraib Sami Ullah - CV</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .cv-container {
+            background-color: #fff;
+            width: 800px;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 30px;
+        }
+
+        /* Left Column / Header Style */
+        .sidebar {
+            border-right: 1px solid #eee;
+            padding-right: 20px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #333;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin: 0;
+            color: #333;
+            text-transform: uppercase;
+        }
+
+        .job-title {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            font-size: 13px;
+            color: #444;
+            word-wrap: break-word;
+        }
+
+        /* Right Column Style */
+        h2 {
+            font-size: 18px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+            margin-top: 30px;
+            color: #222;
+            text-transform: uppercase;
+        }
+
+        .section-content {
+            margin-bottom: 15px;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        .date-location {
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 5px;
+        }
+
+        .skills-list, .interests-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-item {
+            background: #e9ecef;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 13px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .education-item {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-container">
+    <div class="sidebar">
+        <img src="laraib.jpg.jpeg" alt="LARAIB SAMI ULLAH" class="profile-img">
+        
+        <h1>Laraib Sami Ullah</h1>
+        <p class="job-title">Junior Web Designer (Beginner) | IT Student</p>
+        
+        <div class="contact-info">
+            <p><strong>Email:</strong><br>24010105013@skt.umt.edu.pk</p>
+            <p><strong>Location:</strong><br>Daska, Pakistan</p>
+        </div>
+
+        <h2>Skills</h2>
+        <ul class="skills-list">
+            <li class="skill-item">HTML/CSS</li>
+            <li class="skill-item">C++ (OOP/DSA)</li>
+            <li class="skill-item">SQL</li>
+            <li class="skill-item">MS Office</li>
+            <li class="skill-item">Data Entry</li>
+        </ul>
+
+        <h2>Languages</h2>
+        <p class="section-content">
+            <strong>English:</strong> Professional<br>
+            <strong>Urdu:</strong> Working Proficiency
+        </p>
+    </div>
+
+    <div class="main-content">
+        <p class="section-content">
+            Aspiring web designer and cyber security enthusiast. Currently learning to build creative websites and understand the basics of digital security.
+        </p>
+
+        <h2>Work Experience</h2>
+        <div class="section-content">
+            <strong>Junior Web Designer | University Projects</strong>
+            <p class="date-location">03/2026 - Present | Daska, Pakistan</p>
+            <ul>
+                <li>Developed basic web pages using HTML structure (headings, paragraphs, lists).</li>
+                <li>Embedded multimedia elements such as audio and video.</li>
+                <li>Created simple and user-friendly website layouts.</li>
+                <li>Gained foundational knowledge of web designing and development.</li>
+            </ul>
+        </div>
+
+        <h2>Education</h2>
+        <div class="education-item">
+            <strong>BSIT</strong><br>
+            University of Management and Technology (UMT)<br>
+            <span class="date-location">09/2024 - 10/2028 | CGPA: 3.1</span>
+        </div>
+        <div class="education-item">
+            <strong>Science (Intermediate)</strong><br>
+            Apex Group of Colleges / Girls College<br>
+            <span class="date-location">08/2023 - 12/2023 | Marks: 915/1100</span>
+        </div>
+
+        <h2>Projects</h2>
+        <ul>
+            <li><strong>Ludo Game:</strong> Developed using C++.</li>
+            <li><strong>Grade Calculator:</strong> Implemented in DSA.</li>
+            <li><strong>Graph Representation:</strong> Project in Data Structures.</li>
+            <li><strong>Assembly Project:</strong> Simple project in Assembly language.</li>
+        </ul>
+
+        <h2>Interests</h2>
+        <ul class="interests-list">
+            <li class="skill-item">Web Development</li>
+            <li class="skill-item">Cybersecurity</li>
+            <li class="skill-item">Book Reading</li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>
